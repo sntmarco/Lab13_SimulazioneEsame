@@ -37,7 +37,8 @@ class View:
         self.txt_name = ft.TextField(
             label="Soglia",
             width=200,
-            hint_text="Soglia (s)"
+            hint_text="Soglia (s)",
+            disabled = True
         )
         self.btn_conta_edges = ft.ElevatedButton(text="Conta Archi", on_click=self.controller.handle_conta_edges)
         row2 = ft.Row([self.txt_name, self.btn_conta_edges],
